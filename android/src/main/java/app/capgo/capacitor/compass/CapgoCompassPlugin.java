@@ -10,7 +10,7 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 @CapacitorPlugin(name = "CapgoCompass")
 public class CapgoCompassPlugin extends Plugin {
 
-    private final String pluginVersion = "9.0.0";
+    private final String pluginVersion = "9.0.1";
     private CapgoCompass implementation;
     private boolean isListening = false;
     private boolean isWatchingAccuracy = false;
