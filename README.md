@@ -156,8 +156,6 @@ await handle.remove();
 await accuracyHandle.remove();
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -166,6 +164,8 @@ await accuracyHandle.remove();
 - [`@capgo/capacitor-accelerometer`](https://github.com/Cap-go/capacitor-accelerometer) ([docs](https://capgo.app/docs/plugins/accelerometer/)) — Magnetic and true compass heading plus calibration accuracy monitoring. Orientation sensor sibling to `capacitor-accelerometer`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
